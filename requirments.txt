@@ -1,0 +1,4 @@
+## Requirements
+
+- Python 3.10 or higher
+- Tkinter (included with Python)
